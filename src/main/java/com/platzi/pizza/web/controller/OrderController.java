@@ -24,4 +24,9 @@ public class OrderController {
     public ResponseEntity<List<OrderEntity>> getAll(){
         return ResponseEntity.ok(this.orderService.getAll());
     }
+
+    @GetMapping("/today")
+    public ResponseEntity<List<OrderEntity>> getTodayOrder(){
+        return ResponseEntity.ok(this.orderService.getTodayOrders());
+    }
 }
